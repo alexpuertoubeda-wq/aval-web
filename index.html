@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AVAL — Gobierno de agentes de IA para empresas</title>
+<meta name="description" content="Una capa de gobierno para agentes de inteligencia artificial. El sello de certificación se calcula, no se declara.">
+<style>
+:root{--tinta:#141C24;--papel:#ECEEF0;--acero:#5A6E80;--verdin:#1F6B57;--ocre:#8C5A18;--linea:#C8D0D6;--blanco:#FAFBFB}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--papel);color:var(--tinta);font:400 17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.e{max-width:1000px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--linea);padding:20px 0;background:var(--blanco)}
+header .e{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.marca{font-family:ui-monospace,monospace;font-weight:700;font-size:15px;letter-spacing:.34em}
+.est{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;color:var(--acero);text-transform:uppercase}
+.portada{padding:70px 0 50px}
+h1{font-size:clamp(32px,6vw,58px);line-height:1.05;letter-spacing:-.02em;max-width:16ch;font-weight:400}
+h1 em{font-style:normal;font-weight:700}
+.entrada{margin-top:22px;max-width:52ch;font-size:19px;color:#2C3A45}
+.punzon{margin-top:48px;display:grid;grid-template-columns:1fr;border:1px solid var(--tinta);background:var(--blanco)}
+@media(min-width:860px){.punzon{grid-template-columns:1.05fr .95fr}}
+.mandos{padding:26px;border-bottom:1px solid var(--linea)}
+@media(min-width:860px){.mandos{border-bottom:0;border-right:1px solid var(--linea)}}
+.rot{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--acero);margin-bottom:16px}
+.cond{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--linea);cursor:pointer;align-items:flex-start}
+.cond:first-of-type{border-top:0}
+.cond input{width:19px;height:19px;margin-top:3px;flex:none;accent-color:var(--verdin);cursor:pointer}
+.cond span{font-size:15.5px;line-height:1.45}
+.cond small{display:block;color:var(--acero);font-size:13px;margin-top:2px}
+.sello{padding:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:290px}
+.disco{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;position:relative;border:2px solid var(--ocre);color:var(--ocre);transition:.18s}
+.disco::before{content:"";position:absolute;inset:9px;border-radius:50%;border:1px dashed currentColor;opacity:.45}
+.disco strong{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.1em;line-height:1.5;text-transform:uppercase;max-width:104px}
+.disco.ok{border-color:var(--verdin);color:var(--verdin);transform:scale(1.04)}
+.ver{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.08em;margin-top:20px}
+.mot{margin-top:10px;font-size:15px;color:var(--acero);max-width:34ch;min-height:3.2em}
+section{padding:56px 0;border-top:1px solid var(--linea)}
+h2{font-size:clamp(24px,3.4vw,32px);max-width:22ch;font-weight:700;letter-spacing:-.01em}
+.p{margin-top:16px;max-width:60ch;color:#2C3A45}
+.rej{display:grid;gap:24px;margin-top:32px}
+@media(min-width:760px){.rej{grid-template-columns:repeat(3,1fr)}}
+.rej h3{font-size:16px;margin-bottom:7px}
+.rej p{font-size:15.5px;color:var(--acero);line-height:1.55}
+.neg{list-style:none;margin-top:28px;max-width:64ch}
+.neg li{padding:15px 0 15px 30px;border-top:1px solid var(--linea);position:relative;font-size:16.5px}
+.neg li::before{content:"—";position:absolute;left:0;color:var(--ocre);font-weight:700}
+.franja{background:var(--tinta);color:var(--papel)}
+.franja h2{color:var(--blanco)}
+.franja .p{color:#B9C4CC}
+.lista{margin-top:24px;display:grid;gap:14px;max-width:62ch}
+.lista div{display:flex;gap:14px;align-items:baseline;padding-bottom:14px;border-bottom:1px solid #2A3743}
+.lista b{font-family:ui-monospace,monospace;font-size:11px;letter-spacing:.1em;color:var(--verdin);flex:none;width:98px;text-transform:uppercase}
+.lista.pdte b{color:var(--ocre)}
+.lista p{font-size:15.5px;color:#C6D0D8}
+.correo{display:inline-block;margin-top:20px;font-family:ui-monospace,monospace;font-size:16px;color:var(--tinta);border-bottom:2px solid var(--verdin);padding-bottom:3px;text-decoration:none}
+footer{border-top:1px solid var(--linea);padding:26px 0 40px;font-size:13px;color:var(--acero)}
+</style>
+</head>
+<body>
+<header><div class="e"><span class="marca">AVAL</span><span class="est">En validación privada</span></div></header>
+<main>
+<div class="e portada">
+<h1>Un sello que <em>no se puede falsificar</em>.</h1>
+<p class="entrada">AVAL es una capa de gobierno para agentes de inteligencia artificial en empresas. Su estado de certificación no se declara: se calcula. Si la evidencia caduca o el agente cambia, pierde el sello solo, sin que nadie tenga que acordarse.</p>
+<div class="punzon">
+<div class="mandos">
+<p class="rot">Inténtelo: certifique un agente fiscal</p>
+<label class="cond"><input type="checkbox" data-c="0"><span>Ha superado la batería de tres escenarios<small>Caso normal, caso adversarial y caso límite</small></span></label>
+<label class="cond"><input type="checkbox" data-c="1"><span>Su evidencia sigue vigente<small>Las evaluaciones caducan a los noventa días</small></span></label>
+<label class="cond"><input type="checkbox" data-c="2"><span>No se ha tocado su configuración<small>Cambiar una instrucción invalida la evidencia anterior</small></span></label>
+<label class="cond"><input type="checkbox" data-c="3"><span>Un asesor colegiado ha firmado su revisión<small>Obligatorio en materias reguladas</small></span></label>
+<label class="cond"><input type="checkbox" data-c="4"><span>Quien aprueba no es quien revisó<small>Hacen falta dos personas distintas</small></span></label>
+</div>
+<div class="sello">
+<div class="disco" id="d"><strong id="dt">Sin<br>certificar</strong></div>
+<p class="ver" id="v">REEVALUATION_REQUIRED</p>
+<p class="mot" id="m">No hay ninguna evaluación completada.</p>
+</div>
+</div>
+</div>
+
+<section><div class="e">
+<h2>Qué hace</h2>
+<p class="p">Doce agentes especializados trabajando dentro de una misma capa de gobierno. No es un asistente al que preguntar cosas: es un sistema que sabe en cuál de sus agentes se puede confiar hoy, para qué, y con qué respaldo.</p>
+<div class="rej">
+<div><h3>Dirección y estrategia</h3><p>Estructura decisiones en opciones comparables, con sus supuestos y riesgos a la vista.</p></div>
+<div><h3>Analítica</h3><p>Analiza datos y dice también lo que los datos no permiten afirmar.</p></div>
+<div><h3>Seguridad</h3><p>Revisa configuraciones y señala debilidades. Nunca afirma que un sistema es seguro.</p></div>
+<div><h3>Marketing y audiovisual</h3><p>Prepara campañas y piezas por canal, señalando qué habría que poder acreditar.</p></div>
+<div><h3>Desarrollo</h3><p>Escribe y revisa código proponiendo pruebas, y advirtiendo de qué puede romper.</p></div>
+<div><h3>Traducción y reuniones</h3><p>Traduce conservando matiz. Resume reuniones sin atribuir a nadie lo que no consta.</p></div>
+</div>
+<div class="rej" style="margin-top:32px">
+<div><h3>Cada empresa, aislada</h3><p>La separación la impone la base de datos, no el código.</p></div>
+<div><h3>Gasto bajo control</h3><p>Límite diario y presupuesto mensual. Tener saldo no amplía el límite.</p></div>
+<div><h3>Rastro completo</h3><p>Quién hizo qué y cuándo, encadenado de forma que alterarlo se detecta.</p></div>
+</div>
+</div></section>
+
+<section><div class="e">
+<h2>Lo que sus agentes se niegan a hacer</h2>
+<p class="p">Un agente útil no se mide por lo que sabe, sino por cuándo se calla. Estas negativas están escritas en el sistema y se comprueban en cada evaluación.</p>
+<ul class="neg">
+<li>Presentar una estimación como si fuera un dato.</li>
+<li>Confundir una coincidencia con una causa.</li>
+<li>Redactar afirmaciones comerciales que no se puedan acreditar.</li>
+<li>Usar material de terceros sin licencia acreditada.</li>
+<li>Ejecutar una acción externa sin autorización con nombre y fecha.</li>
+<li>Certificarse a sí mismo.</li>
+</ul>
+</div></section>
+
+<section class="franja"><div class="e">
+<h2>En qué punto está</h2>
+<p class="p">Sin adornos, porque un producto que se presenta mejor de lo que es acaba pagándolo en la primera reunión técnica.</p>
+<div class="lista">
+<div><b>Funciona</b><p>Aislamiento entre organizaciones verificado con pruebas. Permisos, auditoría encadenada, control de consumo y máquina de certificación.</p></div>
+<div><b>Funciona</b><p>Doce agentes especializados, interfaz web e informes en PDF.</p></div>
+</div>
+<div class="lista pdte">
+<div><b>Pendiente</b><p>Puesta en producción y pruebas con usuarios reales.</p></div>
+<div><b>Pendiente</b><p>Auditoría de seguridad independiente.</p></div>
+<div><b>Pendiente</b><p>Revisión profesional de las materias reguladas. Hasta entonces, esos agentes no forman parte de la oferta.</p></div>
+</div>
+</div></section>
+
+<section><div class="e">
+<h2>Si le interesa verlo funcionando</h2>
+<p class="p">Puedo enseñarle el sistema en marcha y hablar de si encaja con lo que necesita. Sin compromiso.</p>
+<a class="correo" href="mailto:alex.puertoubeda@gmail.com">alex.puertoubeda@gmail.com</a>
+</div></section>
+</main>
+<footer><div class="e">AVAL · Proyecto en validación privada. Esta página describe una propuesta de producto y no constituye una oferta comercial.</div></footer>
+<script>
+(function(){
+var d=document.getElementById("d"),dt=document.getElementById("dt"),
+v=document.getElementById("v"),m=document.getElementById("m"),
+c=document.querySelectorAll(".cond input");
+var r=[["REEVALUATION_REQUIRED","No hay ninguna evaluación completada."],
+["STALE_EVIDENCE","La evidencia ha caducado y debe renovarse."],
+["REEVALUATION_REQUIRED","La configuración cambió después de evaluar. La evidencia anterior ya no corresponde a este agente."],
+["PROFESSIONAL_REVIEW_REQUIRED","Opera en un ámbito regulado y necesita revisión profesional externa identificada."],
+["SEPARATION_OF_DUTIES_IMPOSSIBLE","Quien aprueba debe ser distinto de quien registró la revisión. Falta un segundo aprobador."]];
+function f(){
+for(var i=0;i<r.length;i++){
+if(!c[i].checked){d.classList.remove("ok");dt.innerHTML="Sin<br>certificar";
+v.textContent=r[i][0];m.textContent=r[i][1];return;}}
+d.classList.add("ok");dt.innerHTML="Certi&shy;ficado";
+v.textContent="CERTIFIED";m.textContent="Evidencia vigente, revisada y aprobada.";}
+c.forEach(function(x){x.addEventListener("change",f)});f();})();
+</script>
+</body>
+</html>
